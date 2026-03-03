@@ -1,6 +1,6 @@
 # Python
 venv/
-Backend/venv/
+backend/venv/
 __pycache__/
 *.pyc
 *.pyo
@@ -8,11 +8,11 @@ __pycache__/
 .Python
 
 # Django
-Backend/db.sqlite3
+backend/db.sqlite3
 *.log
 
 # Environment variables
-Backend/.env
+backend/.env
 frontend/.env*
 .env
 *.env
